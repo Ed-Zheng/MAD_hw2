@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946113298718",
+    "project_id": "madhw2-99162",
+    "storage_bucket": "madhw2-99162.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946113298718:android:837a5811e8c918be91c90f",
+        "android_client_info": {
+          "package_name": "com.example.messageboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAURwNIY9MnuHcX7tAmZN_VvXO17I6LQOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
