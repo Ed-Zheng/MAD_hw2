@@ -21,7 +21,6 @@ class _ChatScreenState extends State<ChatScreen> {
     final messageText = _controller.text.trim();
     if (messageText.isEmpty) return;
 
-    // Fetch firstName and lastName from Firestore
     final userDoc = await FirebaseFirestore.instance
         .collection("users")
         .doc(user.uid)
